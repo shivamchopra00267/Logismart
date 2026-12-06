@@ -1,7 +1,6 @@
 # Smart Delivery Route and Resource Optimization System
 
-**Client:** LogiSmart India (fictional / anonymised)  
-**Project ID:** MSDS-MINOR-OPT-001  
+**Client:** LogiSmart India   
 **Stack:** Java 21, Spring Boot, React, MySQL 8, MySQL Workbench, Maven, Vite; native local setup.
 
 ## 1. Project structure
@@ -27,7 +26,7 @@ Smart_Delivery_Optimization_Project/
 - Vehicle demand: 1,406 Van, 344 Bike, 50 Mini Truck orders.
 - Source workbooks are included in `data/raw/`. CSV exports are in `data/processed/`.
 
-## 3. macOS MacBook Pro M3 setup (native development)
+## 3. macOS setup (native development)
 
 ### Step 1 — Install prerequisites
 Install Xcode Command Line Tools:
@@ -133,32 +132,3 @@ This is a transparent minor-project heuristic, not a globally optimal multi-stop
 6. Working-time overflow is rejected.
 7. Allocation count + unallocated count equals total orders.
 Record actual results in `docs/Completed_Student_Analysis_Template.xlsx` and screenshots in `evidence/`.
-
-## 7. GitHub publishing
-manual
-1. Create a GitHub account and a new **private** repository initially (recommended while reviewing academic data).
-2. In Terminal, from this project root:
-```bash
-git init
-git add .
-git status
-git commit -m "Initial Smart Delivery Optimization project"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/smart-delivery-optimization.git
-git push -u origin main
-```
-3. Replace `YOUR-USERNAME` with your GitHub username and use the repository URL shown by GitHub. Authenticate using GitHub's browser flow or a personal access token; never put a password/token in source files.
-4. For later changes:
-```bash
-git add .
-git commit -m "Describe your change"
-git push
-```
-5. Add screenshots to `evidence/`, update the README with your run outputs, and commit again.
-6. Before making the repository public, review dataset licensing/institution rules and remove any personal/confidential data. The supplied data is described as anonymised/modified for academic use, but confirm submission permissions.
-
-## 8. Submission checklist
-- `docs/Completed_Project_Workbook.docx` — answers inserted into the original workbook document; student identity fields remain blank for you.
-- `docs/Completed_Student_Analysis_Template.xlsx` — populated analysis template.
-- Source code folders, SQL schema, datasets, architecture, README and evidence folder.
-- Add your own screenshots and actual run/test outputs before final LMS submission.
